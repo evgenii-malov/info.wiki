@@ -1,3 +1,15 @@
+# Parsing with Haskell
+
+https://www.youtube.com/watch?v=l28-vOAMKrQ&list=PLd7QXkfmSY7ZLJBy3RpX_ZXjeHg4lvOge&index=12
+https://www.youtube.com/playlist?list=PLNLIbsKl8RYmu_NaSvpvj74MPy8qZSNd8
+https://www.youtube.com/watch?v=Cy4jNMNWMFg
+https://www.youtube.com/watch?v=LeoDCiu_GB0
+https://www.youtube.com/watch?v=N9RUqGYuGfw&t=3851s
+https://www.youtube.com/watch?v=dDtZLm7HIJs
+https://www.youtube.com/playlist?list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc
+https://www.youtube.com/watch?v=PJGz-8jDeIs&list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc&index=13
+https://www.youtube.com/watch?v=jWS7AMBXGkU&list=PLF1Z-APd9zK5uFc8FKr_di9bfsYv8-lbc&index=18&t=76s
+
 # Concurrency
 - http://www.dabeaz.com/coroutines/
 - http://www.dabeaz.com/finalgenerator/index.html
