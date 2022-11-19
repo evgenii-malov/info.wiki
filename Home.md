@@ -1,3 +1,7 @@
+# Type Level Programming
+https://lexi-lambda.github.io/blog/2021/03/25/an-introduction-to-typeclass-metaprogramming/
+https://www.youtube.com/watch?v=VAvuxX_nLiQ&list=PLNLIbsKl8RYmu_NaSvpvj74MPy8qZSNd8&index=16
+
 # Parsing with Haskell
 
 * https://www.youtube.com/watch?v=l28-vOAMKrQ&list=PLd7QXkfmSY7ZLJBy3RpX_ZXjeHg4lvOge&index=12
