@@ -1,6 +1,7 @@
 #
 -- binomial coefficients recc ?
 -- bin search left most right most ?
+-- fibs with fix combinator
 
 # Type Level Programming
 https://lexi-lambda.github.io/blog/2021/03/25/an-introduction-to-typeclass-metaprogramming/
