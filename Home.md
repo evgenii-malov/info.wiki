@@ -1,11 +1,16 @@
 #
--- binomial coefficients recc ?
--- bin search left most right most ?
--- fibs with fix combinator
+* -- binomial coefficients recc ?
+* -- bin search left most right most ?
+* -- fibs with fix combinator
+
+# Haskell compiler
+https://www.aosabook.org/en/ghc.html
+https://gitlab.haskell.org/ghc/ghc/-/wikis/home
+https://www.aosabook.org/en/llvm.html
 
 # Type Level Programming
-https://lexi-lambda.github.io/blog/2021/03/25/an-introduction-to-typeclass-metaprogramming/
-https://www.youtube.com/watch?v=VAvuxX_nLiQ&list=PLNLIbsKl8RYmu_NaSvpvj74MPy8qZSNd8&index=16
+* https://lexi-lambda.github.io/blog/2021/03/25/an-introduction-to-typeclass-metaprogramming/
+* https://www.youtube.com/watch?v=VAvuxX_nLiQ&list=PLNLIbsKl8RYmu_NaSvpvj74MPy8qZSNd8&index=16
 
 # Parsing with Haskell
 
