@@ -9,6 +9,7 @@
 * https://www.aosabook.org/en/llvm.html
 * https://www.youtube.com/results?search_query=stack+based+machine
 * https://www.youtube.com/watch?v=uR_VzYxvbxg&t=2643s
+* https://www.youtube.com/c/DmitrySoshnikov-education/playlists
 
 # Type Level Programming
 * https://lexi-lambda.github.io/blog/2021/03/25/an-introduction-to-typeclass-metaprogramming/
